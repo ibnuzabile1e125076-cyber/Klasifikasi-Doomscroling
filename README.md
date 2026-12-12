@@ -12,7 +12,7 @@
 ## Sumber Data
 Dataset yang digunakan dalam proyek ini dapat diakses melalui tautan berikut:
 - **Nama Dataset:** DATA Riwajat Bermedsos Mahasiswa UHO
-- **Tautan Data:** "https://drive.google.com/drive/folders/1wpX8OkvJC2jKRvQuhD1VD9uY-cD_XldF?usp=drive_link
+- **Tautan Data:** "https://drive.google.com/drive/folders/1wpX8OkvJC2jKRvQuhD1VD9uY-cD_XldF?usp=drive_link"
 
 ## Struktur Repositori
 - `README.md` — Dokumentasi utama proyek.
